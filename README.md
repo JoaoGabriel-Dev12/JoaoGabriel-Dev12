@@ -9,8 +9,6 @@ Gosto de usar a linguagem Java e Spring Framework
 - Java
 - Spring Framework
 - PostgreSQL
-- Swagger API para documentação
-- Render para deploy das APIs
 
 <!--
 **JoaoGabriel-Dev12/JoaoGabriel-Dev12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
